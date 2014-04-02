@@ -1,10 +1,10 @@
 # Installation
-* Create a catkin workspace, and add [robot_vector_control](https://github.com/OSUrobotics/robot_vector_control.git) to the src directory
-* catkin_make the workspace
-* In your rosbuild workspace, download and install
+* On both the desktop and turtlebot, Create a catkin workspace, and add [robot_vector_control](https://github.com/OSUrobotics/robot_vector_control.git) to the src directory
+ * catkin_make the workspace
+* On the desktop, in your rosbuild workspace, download and install
  * [3d_interaction](https://github.com/OSUrobotics/ros-3d-interaction.git) (groovy-devel branch)
  * [glass_ros](https://github.com/OSUrobotics/glass_ros.git)
-* rosmake your rosbuild worspace
+ * rosmake your rosbuild worspace
 * Install turtlebot-simulator (needed for running in simulation only): `sudo apt-get install ros-hydro-turtlebot-simulator`
 * [Configure glass](https://github.com/OSUrobotics/glass_ros/wiki/Setting-Up-Glass#Installation)
 
@@ -20,6 +20,7 @@
 * The robot should autonomously navigate to the intersected point.
 
 ## On a Turtlebot
+* [Bringup the turtlebot](http://wiki.ros.org/turtlebot_bringup/Tutorials/hydro/TurtleBot%20Bringup)
 * Startup turtlebot navigation on the robot: `roslaunch robot_vector_control turtlebot_move_base.launch`
 
 ### Without Glass
