@@ -30,7 +30,7 @@
 * The robot should autonomously navigate to the intersected point.
 
 ### With Glass
-* Start the required desktop components on your desktop/laptop: `roslaunch desktop.launch use_glass:=true ip:=[desktop/laptop ip] port:=[port]`
+* Start the required desktop components on your desktop/laptop: `roslaunch robot_vector_control desktop.launch use_glass:=true ip:=[desktop/laptop ip] port:=[port]`
 * Start the sensor bridge app on glass and point it at the QR code
 * Move the interactive marker so that the glass pose matches the pose in the real world (for example, put the turtlebot next to you, facing in the same direction, and adjust the marker so the frames match)
 * look turn to face the floor somewhere within a few meters of a the turtlebot and double-wink or tap the side of glass
