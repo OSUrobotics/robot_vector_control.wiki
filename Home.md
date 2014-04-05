@@ -21,7 +21,7 @@
 
 ## On a Turtlebot
 * [Bringup the turtlebot](http://wiki.ros.org/turtlebot_bringup/Tutorials/hydro/TurtleBot%20Bringup)
-* (The Kinect may need to be turned on. I used the AMCL launcher: `roslaunch turtlebot_navigation amcl_demo.launch`)
+* (The Kinect or some other nav stuff may need to be turned on. I used the AMCL launcher: `roslaunch turtlebot_navigation amcl_demo.launch`)
 * Startup turtlebot navigation on the robot: `roslaunch robot_vector_control turtlebot_move_base.launch`
 
 ### Without Glass
