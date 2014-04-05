@@ -21,10 +21,12 @@
 
 ## On a Turtlebot
 * [Bringup the turtlebot](http://wiki.ros.org/turtlebot_bringup/Tutorials/hydro/TurtleBot%20Bringup)
+* (The Kinect may need to be turned on. I used the AMCL launcher: `roslaunch turtlebot_navigation amcl_demo.launch`)
 * Startup turtlebot navigation on the robot: `roslaunch robot_vector_control turtlebot_move_base.launch`
 
 ### Without Glass
 * Start the required desktop components on your desktop/laptop: `roslaunch desktop.launch use_glass:=false`
+* Start rviz (`rosrun rviz rviz`) and use this config file: `.../robot_vector_control/marker_control.rviz`
 * Move the interactive marker so it is pointing at the ground somewhere within a few meters of the robot
 * Send a click: `rostopic pub /click std_msgs/Empty -1`
 * The robot should autonomously navigate to the intersected point.
