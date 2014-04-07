@@ -33,7 +33,9 @@
 
 ### With Glass
 * Start the required desktop components on your desktop/laptop: `roslaunch robot_vector_control desktop.launch use_glass:=true ip:=[desktop/laptop ip] port:=[port]`
+* Generate QR code at http://zxing.appspot.com/generator/ by choosing "Text" from the drop-down menu and entering the IP address and port number in the form IP:port (e.g. 192.168.1.113:9999)
 * Start the sensor bridge app on glass and point it at the QR code
-* Move the interactive marker so that the glass pose matches the pose in the real world (for example, put the turtlebot next to you, facing in the same direction, and adjust the marker so the frames match)
-* look turn to face the floor somewhere within a few meters of a the turtlebot and double-wink or tap the side of glass
+* Start RViz (`rosrun rviz rviz`) and use this config file: `.../robot_vector_control/marker_control.rviz`
+* Move the interactive marker in RViz so that the glass pose matches the pose in the real world (for example, put the turtlebot next to you, facing in the same direction, and adjust the marker so the frames match)
+* Look turn to face the floor somewhere within a few meters of a the turtlebot and double-wink or tap the side of glass
 * The robot should autonomously navigate to the intersected point.
