@@ -15,7 +15,8 @@
 * Startup rviz: `` rosrun rviz rviz `rospack find robot_vector_control`/marker_control.rviz ``
 * Start the required desktop components: `roslaunch robot_vector_control desktop.launch use_glass:=false`
 * Move the interactive marker so it is pointing at the ground somewhere within a few meters of the robot
-![](http://web.engr.oregonstate.edu/~lazewatd/wikipics/rviz0-cropped-sm.png) -> ![](http://web.engr.oregonstate.edu/~lazewatd/wikipics/rviz1-cropped-sm.png)
+![](http://web.engr.oregonstate.edu/~lazewatd/wikipics/rviz0-cropped-sm.png) 
+![](http://web.engr.oregonstate.edu/~lazewatd/wikipics/rviz1-cropped-sm.png)
 * Send a click: `rostopic pub /click std_msgs/Empty -1`
 * The robot should autonomously navigate to the intersected point.
 
